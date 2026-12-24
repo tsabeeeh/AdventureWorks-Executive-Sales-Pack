@@ -1,0 +1,131 @@
+product,subcategory,order_lines,revenue,margin_pct,avg_unit_price
+"Mountain-200 Black, 46",Mountain Bikes,620,1373469.55,45.62,2215.27
+"Mountain-200 Black, 42",Mountain Bikes,614,1363142.09,45.61,2220.1
+"Mountain-200 Silver, 38",Mountain Bikes,596,1339462.79,45.61,2247.42
+"Mountain-200 Silver, 46",Mountain Bikes,580,1301100.1,45.61,2243.28
+"Mountain-200 Black, 38",Mountain Bikes,582,1294866.14,45.6,2224.86
+"Mountain-200 Silver, 42",Mountain Bikes,560,1257434.57,45.61,2245.42
+"Road-150 Red, 48",Road Bikes,337,1205876.99,39.32,3578.27
+"Road-150 Red, 62",Road Bikes,336,1202298.72,39.32,3578.27
+"Road-150 Red, 52",Road Bikes,302,1080637.54,39.32,3578.27
+"Road-150 Red, 56",Road Bikes,295,1055589.65,39.32,3578.27
+"Road-150 Red, 44",Road Bikes,281,1005493.87,39.32,3578.27
+"Road-250 Black, 52",Road Bikes,319,734401.2,37.94,2302.2
+"Road-250 Red, 58",Road Bikes,306,702637.65,38.02,2296.2
+"Road-250 Black, 48",Road Bikes,298,691206.26,37.74,2319.48
+"Road-250 Black, 44",Road Bikes,271,628377.26,37.75,2318.74
+"Road-250 Black, 58",Road Bikes,270,622007.1,37.93,2303.73
+"Touring-1000 Blue, 46",Touring Bikes,177,421980.39,37.84,2384.07
+"Road-350-W Yellow, 40",Road Bikes,246,418443.54,36.36,1700.99
+"Touring-1000 Yellow, 46",Touring Bikes,172,410060.04,37.84,2384.07
+"Road-350-W Yellow, 42",Road Bikes,235,399732.65,36.36,1700.99
+"Road-250 Red, 48",Road Bikes,162,395822.7,37.84,2443.35
+"Road-350-W Yellow, 48",Road Bikes,232,394629.68,36.36,1700.99
+"Touring-1000 Blue, 54",Touring Bikes,160,381451.2,37.84,2384.07
+"Touring-1000 Yellow, 54",Touring Bikes,158,376683.06,37.84,2384.07
+"Road-350-W Yellow, 44",Road Bikes,216,367413.84,36.36,1700.99
+"Touring-1000 Yellow, 50",Touring Bikes,151,359994.57,37.84,2384.07
+"Touring-1000 Blue, 50",Touring Bikes,150,357610.5,37.84,2384.07
+"Road-250 Red, 44",Road Bikes,144,351842.4,37.84,2443.35
+"Touring-1000 Blue, 60",Touring Bikes,147,350458.29,37.84,2384.07
+"Road-550-W Yellow, 42",Road Bikes,306,334586.32,37.0,1093.42
+"Touring-1000 Yellow, 60",Touring Bikes,140,333769.8,37.84,2384.07
+"Road-250 Red, 52",Road Bikes,133,324965.55,37.84,2443.35
+"Road-550-W Yellow, 44",Road Bikes,287,312336.59,37.12,1088.28
+"Road-550-W Yellow, 38",Road Bikes,270,293888.52,37.12,1088.48
+"Road-550-W Yellow, 40",Road Bikes,266,290006.82,37.08,1090.25
+"Road-550-W Yellow, 48",Road Bikes,261,283804.11,37.15,1087.37
+"Road-750 Black, 52",Road Bikes,386,208436.14,36.36,539.99
+"Mountain-100 Black, 44",Mountain Bikes,60,202499.4,43.76,3374.99
+"Mountain-100 Silver, 38",Mountain Bikes,58,197199.42,43.76,3399.99
+"Road-750 Black, 48",Road Bikes,363,196016.37,36.36,539.99
+"Road-750 Black, 44",Road Bikes,360,194396.4,36.36,539.99
+"Mountain-100 Black, 48",Mountain Bikes,57,192374.43,43.76,3374.99
+"Road-750 Black, 58",Road Bikes,334,180356.66,36.36,539.99
+"Mountain-100 Silver, 44",Mountain Bikes,49,166599.51,43.76,3399.99
+"Mountain-100 Black, 38",Mountain Bikes,49,165374.51,43.76,3374.99
+"Mountain-100 Black, 42",Mountain Bikes,45,151874.55,43.76,3374.99
+"Mountain-100 Silver, 42",Mountain Bikes,42,142799.58,43.76,3399.99
+"Touring-2000 Blue, 50",Touring Bikes,106,128774.1,37.84,1214.85
+"Mountain-100 Silver, 48",Mountain Bikes,36,122399.64,43.76,3399.99
+"Touring-2000 Blue, 46",Touring Bikes,97,117840.45,37.84,1214.85
+"Mountain-400-W Silver, 38",Mountain Bikes,148,113884.52,45.45,769.49
+"Touring-2000 Blue, 54",Touring Bikes,88,106906.8,37.84,1214.85
+"Mountain-400-W Silver, 46",Mountain Bikes,138,106189.62,45.45,769.49
+"Mountain-400-W Silver, 42",Mountain Bikes,129,99264.21,45.45,769.49
+"Mountain-400-W Silver, 40",Mountain Bikes,128,98494.72,45.45,769.49
+"Touring-2000 Blue, 60",Touring Bikes,81,98402.85,37.84,1214.85
+"Sport-100 Helmet, Red",Helmets,2230,78027.7,62.6,34.99
+"Sport-100 Helmet, Blue",Helmets,2125,74353.75,62.6,34.99
+"Sport-100 Helmet, Black",Helmets,2085,72954.15,62.6,34.99
+"Road-650 Black, 52",Road Bikes,89,66917.68,38.9,751.88
+"Road-650 Red, 48",Road Bikes,88,66721.93,38.67,758.2
+"Road-650 Black, 58",Road Bikes,76,57997.19,38.5,763.12
+"Road-650 Red, 62",Road Bikes,75,57381.98,38.44,765.09
+"Road-650 Black, 60",Road Bikes,76,57158.27,38.89,752.08
+"Road-650 Red, 58",Road Bikes,74,56347.32,38.56,761.45
+"Road-650 Red, 44",Road Bikes,72,54529.66,38.7,757.36
+"Road-650 Black, 62",Road Bikes,65,49048.73,38.8,754.6
+HL Mountain Tire,Tires and Tubes,1396,48860.0,62.6,35.0
+"Road-650 Black, 44",Road Bikes,63,47566.64,38.79,755.03
+"Touring-3000 Blue, 62",Touring Bikes,64,47510.4,37.84,742.35
+Fender Set - Mountain,Fenders,2121,46619.58,62.6,21.98
+"Road-650 Red, 52",Road Bikes,61,46084.55,38.77,755.48
+"Road-650 Black, 48",Road Bikes,60,45553.24,38.64,759.22
+"Touring-3000 Yellow, 44",Touring Bikes,59,43798.65,37.84,742.35
+"Touring-3000 Yellow, 50",Touring Bikes,59,43798.65,37.84,742.35
+"Touring-3000 Blue, 58",Touring Bikes,57,42313.95,37.84,742.35
+"Touring-3000 Blue, 54",Touring Bikes,55,40829.25,37.84,742.35
+Hydration Pack - 70 oz.,Hydration Packs,733,40307.67,62.6,54.99
+"Road-650 Red, 60",Road Bikes,53,40072.31,38.75,756.08
+All-Purpose Bike Stand,Bike Stands,249,39591.0,62.6,159.0
+Hitch Rack - 4-Bike,Bike Racks,328,39360.0,62.6,120.0
+"Touring-3000 Blue, 44",Touring Bikes,53,39344.55,37.84,742.35
+"Touring-3000 Yellow, 62",Touring Bikes,50,37117.5,37.84,742.35
+"Touring-3000 Blue, 50",Touring Bikes,48,35632.8,37.84,742.35
+"Touring-3000 Yellow, 54",Touring Bikes,48,35632.8,37.84,742.35
+"Touring-3000 Yellow, 58",Touring Bikes,47,34890.45,37.84,742.35
+ML Mountain Tire,Tires and Tubes,1161,34818.39,62.6,29.99
+"Mountain-500 Black, 44",Mountain Bikes,58,31319.42,45.45,539.99
+"Mountain-500 Black, 48",Mountain Bikes,56,30239.44,45.45,539.99
+"Mountain-500 Silver, 48",Mountain Bikes,50,28249.5,45.45,564.99
+HL Road Tire,Tires and Tubes,858,27970.8,62.6,32.6
+"Mountain-500 Silver, 52",Mountain Bikes,48,27119.52,45.45,564.99
+Touring Tire,Tires and Tubes,935,27105.65,62.6,28.99
+"Mountain-500 Black, 42",Mountain Bikes,49,26459.51,45.45,539.99
+"Mountain-500 Black, 40",Mountain Bikes,48,25919.52,45.45,539.99
+"Mountain-500 Silver, 42",Mountain Bikes,45,25424.55,45.45,564.99
+"Mountain-500 Silver, 40",Mountain Bikes,45,25424.55,45.45,564.99
+"Women's Mountain Shorts, L",Shorts,363,25406.37,62.6,69.99
+"Women's Mountain Shorts, M",Shorts,352,24636.48,62.6,69.99
+ML Road Tire,Tires and Tubes,926,23140.74,62.6,24.99
+"Long-Sleeve Logo Jersey, L",Jerseys,452,22595.48,23.0,49.99
+LL Road Tire,Tires and Tubes,1044,22435.56,62.6,21.49
+"Mountain-500 Black, 52",Mountain Bikes,41,22139.59,45.45,539.99
+"Long-Sleeve Logo Jersey, M",Jerseys,442,22095.58,23.0,49.99
+"Short-Sleeve Classic Jersey, XL",Jerseys,409,22081.91,23.0,53.99
+"Mountain-500 Silver, 44",Mountain Bikes,39,22034.61,45.45,564.99
+"Short-Sleeve Classic Jersey, M",Jerseys,407,21973.93,23.0,53.99
+"Short-Sleeve Classic Jersey, S",Jerseys,406,21919.94,23.0,53.99
+LL Mountain Tire,Tires and Tubes,862,21541.38,62.6,24.99
+"Long-Sleeve Logo Jersey, S",Jerseys,429,21445.71,23.0,49.99
+"Women's Mountain Shorts, S",Shorts,304,21276.96,62.6,69.99
+Water Bottle - 30 oz.,Bottles and Cages,4244,21177.56,62.6,4.99
+"Long-Sleeve Logo Jersey, XL",Jerseys,413,20645.87,23.0,49.99
+Mountain Bottle Cage,Bottles and Cages,2025,20229.75,62.6,9.99
+"Short-Sleeve Classic Jersey, L",Jerseys,374,20192.26,23.0,53.99
+AWC Logo Cap,Caps,2190,19688.1,23.0,8.99
+Mountain Tire Tube,Tires and Tubes,3095,15444.05,62.6,4.99
+Road Bottle Cage,Bottles and Cages,1712,15390.88,62.6,8.99
+"Classic Vest, M",Vests,199,12636.5,62.6,63.5
+"Classic Vest, L",Vests,195,12382.5,62.6,63.5
+"Half-Finger Gloves, M",Gloves,499,12220.51,62.6,24.49
+"Half-Finger Gloves, S",Gloves,488,11951.12,62.6,24.49
+"Half-Finger Gloves, L",Gloves,443,10849.07,62.6,24.49
+"Classic Vest, S",Vests,168,10668.0,62.6,63.5
+Road Tire Tube,Tires and Tubes,2376,9480.24,62.6,3.99
+Touring Tire Tube,Tires and Tubes,1488,7425.12,62.6,4.99
+Patch Kit/8 Patches,Tires and Tubes,3191,7307.39,62.6,2.29
+Bike Wash - Dissolver,Cleaners,908,7218.6,62.6,7.95
+"Racing Socks, M",Socks,298,2679.02,62.6,8.99
+"Racing Socks, L",Socks,270,2427.3,62.6,8.99

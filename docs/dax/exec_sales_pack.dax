@@ -1,0 +1,91 @@
+// ============================================================================
+// exec_sales_pack.dax
+// Measure layer for the AdventureWorks executive sales pack (Power BI Desktop).
+// Model: FactInternetSales + DimProduct + DimProductSubcategory +
+//        DimProductCategory + DimCustomer + DimGeography + DimSalesTerritory +
+//        DimDate + DimPromotion.
+// ============================================================================
+
+// ------------------------------------------------------------------ base ----
+
+Revenue = SUM ( FactInternetSales[SalesAmount] )
+
+Product Cost = SUM ( FactInternetSales[TotalProductCost] )
+
+Gross Profit = [Revenue] - [Product Cost]
+
+Gross Margin % = DIVIDE ( [Gross Profit], [Revenue] )
+
+Orders = DISTINCTCOUNT ( FactInternetSales[SalesOrderNumber] )
+
+Order Lines = COUNTROWS ( FactInternetSales )
+
+Units = SUM ( FactInternetSales[OrderQuantity] )
+
+Average Order Value = DIVIDE ( [Revenue], [Orders] )
+
+Revenue per Unit = DIVIDE ( [Revenue], [Units] )
+
+// ------------------------------------------------- time intelligence --------
+// DimDate is marked as the date table on FullDateAlternateKey.
+
+Revenue PY =
+CALCULATE ( [Revenue], SAMEPERIODLASTYEAR ( DimDate[FullDateAlternateKey] ) )
+
+Revenue YoY % =
+DIVIDE ( [Revenue] - [Revenue PY], [Revenue PY] )
+
+Revenue YTD =
+TOTALYTD ( [Revenue], DimDate[FullDateAlternateKey] )
+
+Margin PP Change YoY =
+// margin is a ratio, so the year-over-year comparison is in percentage points
+( [Gross Margin %] - CALCULATE ( [Gross Margin %], SAMEPERIODLASTYEAR ( DimDate[FullDateAlternateKey] ) ) ) * 100
+
+// ------------------------------------------------------- territory view ----
+
+Territory Revenue Share % =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALL ( DimSalesTerritory ) ) )
+
+Territory Rank =
+RANKX ( ALL ( DimSalesTerritory[SalesTerritoryRegion] ), [Revenue], , DESC )
+
+// --------------------------------------------------------- product view ----
+
+Category Revenue Share % =
+DIVIDE ( [Revenue], CALCULATE ( [Revenue], ALL ( DimProductCategory ) ) )
+
+Bikes Margin % =
+CALCULATE ( [Gross Margin %], DimProductCategory[EnglishProductCategoryName] = "Bikes" )
+
+Components Margin % =
+CALCULATE ( [Gross Margin %], DimProductCategory[EnglishProductCategoryName] = "Components" )
+
+Products Without Category =
+// 209 products have no subcategory, so they never reach a category. This measure
+// exists so the pack can show the gap instead of leaving a hole in the total.
+CALCULATE ( COUNTROWS ( DimProduct ), ISBLANK ( DimProduct[ProductSubcategoryKey] ) )
+
+// ------------------------------------------------- model-health measures ----
+
+Fact Rows = COUNTROWS ( FactInternetSales )
+
+Orphan Product Rows =
+CALCULATE ( COUNTROWS ( FactInternetSales ), ISBLANK ( RELATED ( DimProduct[ProductKey] ) ) )
+
+Revenue in Category Rollup =
+CALCULATE ( [Revenue], FILTER ( FactInternetSales, NOT ISBLANK ( RELATED ( DimProduct[ProductSubcategoryKey] ) ) ) )
+
+Unallocated Revenue =
+[Revenue] - [Revenue in Category Rollup]
+
+Unallocated Revenue % =
+DIVIDE ( [Unallocated Revenue], [Revenue] )
+
+// ----------------------------------------------------------- formatting ----
+
+Revenue (m) = DIVIDE ( [Revenue], 1000000 )
+
+Revenue Label = FORMAT ( [Revenue (m)], "$#,0.00" ) & "m"
+
+Margin Label = FORMAT ( [Gross Margin %], "0.0%" )

@@ -1,0 +1,11 @@
+territory,country,territory_group,order_lines,revenue,gross_profit,margin_pct,avg_order_value
+Australia,Australia,Pacific,13345,9061000.58,3685855.08,40.68,1348.76
+Southwest,United States,North America,12265,5718150.81,2371763.4,41.48,1044.79
+Northwest,United States,North America,8993,3649866.55,1519631.3,41.64,899.42
+United Kingdom,United Kingdom,Europe,6906,3391712.21,1390490.78,41.0,1119.01
+Germany,Germany,Europe,5625,2894312.34,1187370.77,41.02,1165.18
+France,France,Europe,5558,2644017.71,1086264.72,41.08,1064.42
+Canada,Canada,North America,7620,1977844.86,829921.5,41.96,586.03
+Southeast,United States,North America,39,12238.85,5332.43,43.57,719.93
+Northeast,United States,North America,27,6532.47,2902.76,44.44,653.25
+Central,United States,North America,20,3000.83,1350.92,45.02,333.43

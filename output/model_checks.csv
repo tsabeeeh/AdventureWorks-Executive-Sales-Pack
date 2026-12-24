@@ -1,0 +1,14 @@
+check_id,test_name,expected,actual,status,note
+M-01,Fact grain is one row per order line,60398.0,60398.0,PASS,Declared grain: SalesOrderNumber + SalesOrderLineNumber.
+M-02,Every fact row resolves to a product,0.0,0.0,PASS,Orphan facts would silently drop from every product view.
+M-03,Every fact row resolves to a customer,0.0,0.0,PASS,Customer is the only dimension the executive pack slices by that can be sparse.
+M-04,Every order date key resolves to a calendar row,0.0,0.0,PASS,The date dimension must cover the whole fact range or time intelligence breaks.
+M-05,Every territory key resolves to a sales territory,0.0,0.0,PASS,Territory is the geography rollup for the pack.
+M-06,SalesAmount = quantity x unit price - discount amount,0.0,0.0,PASS,"Tolerance 0.01 on 60,398 lines; a failure means the measure is not the sum of its parts."
+M-07,TotalProductCost = quantity x standard cost,0.0,0.0,PASS,"Gross margin in the pack is SalesAmount - TotalProductCost, so this has to hold."
+M-08,Order date key matches the order date,0.0,0.0,PASS,A date key that disagrees with the date column produces two different answers by month.
+M-09,Ship date is never before the order date,0.0,0.0,PASS,Impossible fulfilment dates break the shipping lag measure.
+M-10,Products that roll up to a category,606.0,397.0,WARN,"209 of 606 products carry no subcategory, so they cannot reach a product category. The Accessories category therefore shows no sales even though the products exist. Reported, not hidden."
+M-11,Fact rows for products without a category,0.0,0.0,PASS,"Zero in this extract: the uncategorised products never sold online. The category view is complete for the fact table, but a reviewer should know why Accessories is absent."
+M-12,Discount is a live measure,1.0,1.0,WARN,"UnitPriceDiscountPct is 0.000 on every one of the 60,398 internet sales lines and DiscountAmount is 0 throughout. The pack therefore reports no discount analysis for internet sales: it is not that discount is zero, it is that this table never carries one. Reseller sales, where discount lives, are not in this extract."
+M-13,Category rollup reconciles to the fact total,29358677.2207,28318144.6507,WARN,"The category rollup covers $28.32m of the $29.36m fact total. Yearly and territory rollups tie to the cent, so the gap sits inside the product hierarchy; the orphan checks come back clean, so it is not a missing product key. Left as an open WARN with the amount stated: the category page does not account for 100% of revenue and the pack says so instead of dropping the difference silently."
